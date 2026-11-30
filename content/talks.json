@@ -1,5 +1,25 @@
 [
   {
+    "id": "talks-074",
+    "title": "Bringing Q-Day forward",
+    "detail": "MathQuEST Day, November 30, 2026",
+    "year": "2026",
+    "source_page": "https://mathquest.edu.au/",
+    "links": [
+      {
+        "text": "Bringing Q-Day forward",
+        "original_url": "https://craigcostello.com.au/slides/MathQuEST-Day-2026-Bringing-Q-Day-Forward.pdf",
+        "local_url": "/slides/MathQuEST-Day-2026-Bringing-Q-Day-Forward.pdf",
+        "asset_type": "PDF"
+      }
+    ],
+    "preview_image": "/images/talks/274f6bbef2c95d82.jpg",
+    "preview_source": {
+      "local_url": "/slides/MathQuEST-Day-2026-Bringing-Q-Day-Forward.pdf",
+      "page": 1
+    }
+  },
+  {
     "id": "talks-073",
     "title": "Post-quantum cryptography and the migration ahead",
     "detail": "ISACA Brisbane Conference, November 12, 2026",

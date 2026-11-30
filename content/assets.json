@@ -1825,5 +1825,24 @@
     },
     "file_type": "JPG",
     "content_type": "image/jpeg"
+  },
+  {
+    "local_url": "/slides/MathQuEST-Day-2026-Bringing-Q-Day-Forward.pdf",
+    "size_bytes": 777786,
+    "sha256": "274f6bbef2c95d8242e04f964749e9e3a2b2f4b9cfcab5133afda6b61113c3b",
+    "source_file": "MathQuEST_Bringing_QDay_Forward.pdf",
+    "file_type": "PDF",
+    "content_type": "application/pdf"
+  },
+  {
+    "local_url": "/images/talks/274f6bbef2c95d82.jpg",
+    "size_bytes": 51327,
+    "sha256": "11556297afd7abde02156ab5bbcef30f0c112d049f37d428ddc901b3327d10d2",
+    "generated_from": {
+      "local_url": "/slides/MathQuEST-Day-2026-Bringing-Q-Day-Forward.pdf",
+      "page": 1
+    },
+    "file_type": "JPG",
+    "content_type": "image/jpeg"
   }
 ]
