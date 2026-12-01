@@ -1,5 +1,25 @@
 [
   {
+    "id": "talks-075",
+    "title": "Isogenies: hard problems for a quantum world",
+    "detail": "AustMS Annual Meeting, Perth, December 1, 2026",
+    "year": "2026",
+    "source_page": "https://austms2026.org.au/",
+    "links": [
+      {
+        "text": "Isogenies: hard problems for a quantum world",
+        "original_url": "https://craigcostello.com.au/slides/AustMS-2026-Isogenies-Hard-Problems-for-a-Quantum-World.pdf",
+        "local_url": "/slides/AustMS-2026-Isogenies-Hard-Problems-for-a-Quantum-World.pdf",
+        "asset_type": "PDF"
+      }
+    ],
+    "preview_image": "/images/talks/b8de446dab1bff1f.jpg",
+    "preview_source": {
+      "local_url": "/slides/AustMS-2026-Isogenies-Hard-Problems-for-a-Quantum-World.pdf",
+      "page": 1
+    }
+  },
+  {
     "id": "talks-074",
     "title": "Bringing Q-Day forward",
     "detail": "MathQuEST Day, November 30, 2026",

@@ -1844,5 +1844,24 @@
     },
     "file_type": "JPG",
     "content_type": "image/jpeg"
+  },
+  {
+    "local_url": "/slides/AustMS-2026-Isogenies-Hard-Problems-for-a-Quantum-World.pdf",
+    "size_bytes": 4960199,
+    "sha256": "b8de446dab1bff1fa92147de839557667b3aa6b5cd752aa99b15c2836bdaff9e",
+    "source_file": "Isogenies_ hard problems for a quantum world.pdf",
+    "file_type": "PDF",
+    "content_type": "application/pdf"
+  },
+  {
+    "local_url": "/images/talks/b8de446dab1bff1f.jpg",
+    "size_bytes": 75880,
+    "sha256": "13966ee75e924c73dd7e43a9b96fcb80d5d46fa2f8fa05254a41a9329c86c7c3",
+    "generated_from": {
+      "local_url": "/slides/AustMS-2026-Isogenies-Hard-Problems-for-a-Quantum-World.pdf",
+      "page": 1
+    },
+    "file_type": "JPG",
+    "content_type": "image/jpeg"
   }
 ]
