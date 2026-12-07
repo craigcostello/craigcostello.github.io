@@ -1,5 +1,22 @@
 [
   {
+    "id": "media-035",
+    "title": "Maths, AI and encryption",
+    "detail": "triple j Hack, December 7, 2026 · Interview starts at 06:56",
+    "year": "2026",
+    "source_page": "https://www.abc.net.au/triplej/programs/hack/israel-election-maths-problem-ai-data-breach/107457118",
+    "links": [
+      {
+        "text": "Listen to the interview",
+        "original_url": "https://www.abc.net.au/triplej/programs/hack/israel-election-maths-problem-ai-data-breach/107457118"
+      }
+    ],
+    "format": "radio",
+    "category": "watch",
+    "outlet": "triple j Hack",
+    "local_image": "/images/media/media-014.png"
+  },
+  {
     "title": "I thought maths was my superpower. Then AI changed everything",
     "detail": "IT Brief Australia",
     "year": "2026",
