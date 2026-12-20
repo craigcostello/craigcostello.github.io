@@ -63,3 +63,7 @@ h1,h2,h3,.detail,.person-name,.career-content,.tile-meta{overflow-wrap:anywhere}
  .profile-mark{grid-column:2;grid-row:1;width:96px;height:126px}
 }
 @media(max-width:380px){.profile-mark{width:110px;height:136px}}
+/* Six featured interviews and videos form two balanced rows on desktop. */
+@media(min-width:851px){.section[aria-labelledby="watch"]>.tile-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* The count sits in a flex item on small screens, which discards plain whitespace. */
+.archive>summary span{margin-left:.35em}
